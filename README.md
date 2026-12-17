@@ -1,68 +1,39 @@
-### Hello 👋, I'm Md Dilshan
+### Hey 👋, I'm Md Dilshan
 
-I'm a CSE undergraduate who likes figuring out how things work and building things myself.
+**build. ship. see people use it.**
 
-Most of what you'll find here comes from things I'm learning or problems I'm trying to solve — DSA and competitive programming, C++, Java, databases, system design, and full-stack development.
+CSE undergrad at Chandigarh University (class of 2028), **looking for SDE / backend internships**.
 
-I don't really stick to one kind of project. Sometimes it's a few lines solving a problem, sometimes it's a small experiment, and sometimes it turns into something people actually use.
-
----
-
-### What I'm Building
-
-**[Edubits](https://edubits-ten.vercel.app)** — A project I built to bring the academic resources I and other students were already using — playlists, PYQs, and study material — into one place, along with useful tools like SGPA/CGPA calculators, internal marks calculation, progress tracking, quizzes, and a task tracker.
-
-**600+ users and counting.**
-
-`React` `Node.js` `Express` `MongoDB` `Cloudinary` `JWT` `Passport.js`
+**Languages:** C++, Java, JavaScript  
+**Backend:** Node.js, Express, MongoDB, REST APIs  
+**Frontend:** React
 
 ---
 
-### What You'll Find Here
+### What I've built
 
-- **Competitive Programming** — solutions, editorials, and the reasoning behind problems from Codeforces, LeetCode, AtCoder, CodeChef, and NeetCode.
-- **DSA** — problems I'm solving while getting better at algorithms and data structures.
-- **System Design** — case studies and experiments around designing scalable systems.
-- **Java & C++** — OOP, databases, low-level concepts, and problem solving.
-- **Full Stack** — React, Node.js, REST APIs, MongoDB, PostgreSQL, and whatever else I happen to be experimenting with.
-- **Small Projects & Experiments** — tools, extensions, utilities, and ideas that seemed worth building.
+- **[Edubits](https://edubits-ten.vercel.app)**: exam resources, grade calculators, quizzes and task tracking in one place, replacing last-minute scrambles through senior-run WhatsApp groups. **1000+ users.** Google OAuth with JWT auth, rate limiting, and fixes for DB indexing and leaderboard memory issues.  
+  `React` `Node.js` `Express` `MongoDB` `Cloudinary`
 
----
+- **[LearnShit.xyz](https://learnshit.xyz)** (co-built with a friend): step through your code in the browser and watch pointers, call stacks and data structures change. I built the resources section and contribute across frontend and backend.  
+  `React` `TypeScript` `D3` `Pyodide`
 
-### How I Learn
-
-I learn better by building than by just reading.
-
-A concept usually sticks when I've had to use it, struggled with it, broken something with it, and eventually understood why it works.
-
-That's pretty much what this GitHub is — a record of that process.
+- **[Razorpay Telegram Bridge](https://github.com/Imdilshan/Razorpay-Telegram-Bridge)**: merchants check collections, payments and settlements from chat, in English or Hinglish, with API credentials encrypted using AES-256-GCM. Built for Razorpay's internship hackathon, moved from WhatsApp to Telegram when Twilio's issues and costs got in the way. It wasn't selected, but 3 days after the results Razorpay announced a WhatsApp integration. The problem was real.  
+  `Node.js` `Express` `MongoDB` `Telegram Bot API`
 
 ---
 
-### Outside Code
+### Problem solving
 
-**♟ Chess**
-
-I play chess whenever I get some free time. My rapid rating has crossed **2100**, reaching the **top ~2% of players** at my peak.
-
-I like chess for more than the game itself — calculation, pattern recognition, decision-making under uncertainty, and learning to live with the consequences of a move.
-
-**🧠 Psychology**
-
-I don't know much about psychology from textbooks. Most of my interest comes from watching people.
-
-I'm curious about the gap between **what people see, what they think they see, what they say, and what they actually do**.
-
-I pay attention to things like:
-- how often people act on autopilot without realizing it
-- whether people recognize the patterns in their own behavior
-- how much of a decision is conscious vs. habitual
-- why people sometimes behave differently from what they believe about themselves
-
-It's less about labeling people and more about trying to understand the patterns.
+**550+ problems solved** and **90+ rated contests** across [LeetCode](https://leetcode.com/u/XDhighfive/), [Codeforces](https://codeforces.com/profile/highfive), [CodeChef](https://www.codechef.com/users/xdhighfive) and [AtCoder](https://atcoder.jp/users/highfive).
 
 ---
 
-### Connect
+### Also
 
-[LinkedIn](https://www.linkedin.com/in/mddilshan) · [Lichess](https://lichess.org/@/BIryani_Eater) · [Edubits](https://edubits0.vercel.app)
+- I use AI tools to ship faster, and own the code I ship
+- ♟ Chess: **2100+** rapid, top ~2% at peak
+
+---
+
+[Resume](https://drive.google.com/file/d/1AKWaRMFfJePDL6Oo1F5WdD4wbA0Ct-rj/view) · [Email](mailto:tomddilshan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mddilshan) · [Lichess](https://lichess.org/@/BIryani_Eater)
