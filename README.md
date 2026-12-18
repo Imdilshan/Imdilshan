@@ -36,4 +36,4 @@ CSE undergrad at Chandigarh University (class of 2028), **looking for SDE / back
 
 ---
 
-[Resume](https://drive.google.com/file/d/1AKWaRMFfJePDL6Oo1F5WdD4wbA0Ct-rj/view) · [Email](mailto:tomddilshan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mddilshan) · [Lichess](https://lichess.org/@/BIryani_Eater)
+[Resume](https://drive.google.com/file/d/1AKWaRMFfJePDL6Oo1F5WdD4wbA0Ct-rj/view) · [Email](mailto:tomddilshan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mddilshan) · [Lichess](https://lichess.org/@/BIryani_Eater) [Chess.com](https://www.chess.com/member/xd_biryani_eater)
