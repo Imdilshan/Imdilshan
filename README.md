@@ -32,7 +32,7 @@ CSE undergrad at Chandigarh University (class of 2028), **looking for SDE / back
 ### Also
 
 - I use AI tools to ship faster, and own the code I ship
-- ♟ Chess: **2100+** rapid, top ~2% at peak
+- ♟ Chess: **2100+** rapid, top ~1% at peak
 
 ---
 
